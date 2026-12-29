@@ -12,5 +12,9 @@ A coffee shop website built as a university course project (2026).
 
 ## Built with
 HTML, CSS, JavaScript, PHP, Microsoft SQL Server, VS Code
-
+## Screenshots
+![Home page](home2.jpeg)
+![Home page](home.jpeg)
+![Menu](Menu.jpeg)
+![Contact](Contact.jpeg)
 
